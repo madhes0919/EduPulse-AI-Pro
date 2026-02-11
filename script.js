@@ -141,3 +141,4 @@ function appendMsg(t, r) {
     box.scrollTop = box.scrollHeight;
 
 }
+
