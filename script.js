@@ -1,4 +1,4 @@
-const API_KEY = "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"; 
+const API_KEY = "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"; 
 const API_URL = "https://api.groq.com/openai/v1/chat/completions";
 
 let uploadedText = "";
@@ -139,4 +139,5 @@ function appendMsg(t, r) {
     div.innerHTML = t.replace(/\n/g, '<br>');
     box.appendChild(div);
     box.scrollTop = box.scrollHeight;
+
 }
